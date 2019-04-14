@@ -18,6 +18,6 @@ Hode also lets you traverse the data "edgewise", from relationships to their mem
 
 # Disadvantages of Hode
 
-I don't know how well it scales. Surely not as well as an established graph database.
+I don't know how well it scales. Surely not as well as an established graph database. If you're using it for a personal knowledge base, you're probably fine; if you're using it to compete with Google, it's not there yet.
 
 It's still alpha. It will evolve, and to my knowledge so far it has only one user, although a few more people say they're excited to try it.
